@@ -13,7 +13,7 @@ linkedFrom: []
 
 The Catalog is a collection of “things” that I want to share with The Internet.
 
-It’s inspired in part by [Martin Fowler’s Bliki](https://martinfowler.com/bliki/WhatIsaBliki.html), which I find endlessly useful as a reference point when discussing or researching topics. The ability to point to an entry on a topic to say "here, this is what I mean" is incredibly useful, and I'm not sure anyone's done it better than Martin Fowler. His bliki certainly isn't comprehensive, and the depth of the articles varies dramatically, but it's **useful, **and I'm hoping this will be as well, if only for myself.
+It’s inspired in part by [Martin Fowler’s Bliki](https://martinfowler.com/bliki/WhatIsaBliki.html), which I often lean on as a reference point when discussing or researching topics. The ability to point to an entry on a topic to say "here, this is what I mean" is incredibly useful, and I'm not sure anyone's done it better than Martin Fowler. His bliki certainly isn't comprehensive, and the depth of the articles varies dramatically, but it's **useful, **and I'm hoping this will be as well, if only for myself.
 
 Some examples from Fowler’s Bliki:
 
